@@ -1,4 +1,3 @@
-
 const CONFIG = {
   github: {
     username: 'martinaianaro99',
@@ -48,7 +47,7 @@ const CONFIG = {
     phone: '',
     email: '',
   },
-  resume: { fileUrl: '' },
+  resume: { fileUrl: 'https://martinaianaro99.github.io/CV_Martina_Ianaro.pdf' },
   skills: [
     'Python', 'PyTorch', 'LLMs', 'Vision-Language Models', 'RAG',
     'LLM-as-a-judge', 'Docker', 'Git', 'Java', 'C', 'OCaml',
@@ -89,7 +88,7 @@ const CONFIG = {
       institution: 'University of Bologna',
       degree: 'PhD, Computer Science and Engineering',
       from: '2023',
-      to: '2027 (expected)',
+      to: '2026',
     },
     {
       institution: 'University of Bologna',
@@ -104,7 +103,6 @@ const CONFIG = {
       to: '2020',
     },
   ],
-  // Se non hai ancora il link della pubblicazione, lascia l'array vuoto: publications: []
   publications: [
     {
       title: 'Order Matters: LVLMs as Judges for Temporal Reasoning in Image Sequences',
