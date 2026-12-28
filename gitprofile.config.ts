@@ -58,7 +58,7 @@ const CONFIG = {
       company: 'SACMI Imola',
       position: 'Industrial PhD Researcher, Applied AI',
       from: 'January 2023',
-      to: 'Present',
+      to: 'October 2026',
       companyLink: '',
     },
     {
