@@ -108,10 +108,18 @@ const CONFIG = {
   publications: [
     {
       title: 'Order Matters: LVLMs as Judges for Temporal Reasoning in Image Sequences',
-      conferenceName: 'ACM Multimedia 2026 (Brave New Ideas)',
+      conferenceName: 'ACM Multimedia 2026, pp. 16535-16544',
       journalName: '',
-      authors: 'Martina Ianaro, Maurizio Gabbrielli, Joao Magalhaes',
-      link: 'https://example.com',
+      authors: 'M Ianaro, G Fernandes, M Gabbrielli, J Magalhaes',
+      link: 'https://scholar.google.com/citations?view_op=view_citation&hl=it&user=gj268vYAAAAJ&authuser=1&citation_for_view=gj268vYAAAAJ:d1gkVwhDpl0C',
+      description: '',
+    },
+    {
+      title: 'DECODE: Overcoming the Perception Bottleneck in Small Vision-Language Models for Computer Science Education',
+      conferenceName: 'International Conference on Computational Science and Its Applications (ICCSA)',
+      journalName: '',
+      authors: 'M Ianaro, M Gabbrielli',
+      link: 'https://scholar.google.com/citations?view_op=view_citation&hl=it&user=gj268vYAAAAJ&authuser=1&citation_for_view=gj268vYAAAAJ:qjMakFHDy7sC',
       description: '',
     },
   ],
