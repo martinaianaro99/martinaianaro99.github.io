@@ -4,22 +4,30 @@ const CONFIG = {
   },
   base: '/',
   projects: {
-    github: {
-      display: true,
-      header: 'GitHub Projects',
-      mode: 'automatic',
-      automatic: {
-        sortBy: 'stars',
-        limit: 6,
-        exclude: { forks: true, projects: [] },
+  github: {
+    display: true,
+    header: 'GitHub Projects',
+    mode: 'manual',
+    automatic: {
+      sortBy: 'stars',
+      limit: 8,
+      exclude: {
+        forks: false,
+        projects: [],
       },
-      manual: { projects: [] },
     },
-    external: {
-      header: 'Research and Projects',
-      projects: [],
+    manual: {
+      projects: [
+        'martinaianaro99/rag-agent-eval-lab',
+        'martinaianaro99/martinaianaro99.github.io',
+      ],
     },
   },
+  external: {
+    header: 'My Projects',
+    projects: [],
+  },
+},
   seo: {
     title: 'Martina Ianaro',
     description: 'PhD Candidate in Multimodal AI & RAG, University of Bologna',
@@ -126,12 +134,12 @@ const CONFIG = {
   googleAnalytics: { id: '' },
   hotjar: { id: '', snippetVersion: 6 },
   themeConfig: {
-    defaultTheme: 'light',
+    defaultTheme: 'emerald',
     disableSwitch: false,
     respectPrefersColorScheme: false,
     displayAvatarRing: true,
-    themes: ['light', 'dark', 'nord'],
-  },
+   themes: ['light', 'dark', 'nord', 'cupcake', 'bumblebee', 'emerald', 'corporate', 'synthwave', 'retro', 'cyberpunk'],
+},
   footer: '',
   enablePWA: false,
 };
