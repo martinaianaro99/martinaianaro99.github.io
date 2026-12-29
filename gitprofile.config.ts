@@ -18,7 +18,7 @@ const CONFIG = {
     },
     manual: {
       projects: [
-        'martinaianaro99/rag-agent-eval-lab'
+        'martinaianaro99/RAG-Agent-Eval-Lab'
       ],
     },
   },
