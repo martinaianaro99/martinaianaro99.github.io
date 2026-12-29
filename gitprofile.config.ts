@@ -49,9 +49,10 @@ const CONFIG = {
   },
   resume: { fileUrl: 'https://martinaianaro99.github.io/CV_Martina_Ianaro.pdf' },
   skills: [
-    'Python', 'PyTorch', 'LLMs', 'Vision-Language Models', 'RAG',
-    'LLM-as-a-judge', 'Docker', 'Git', 'Java', 'C', 'OCaml',
-  ],
+  'Python', 'PyTorch', 'GPU', 'Multimodal LLMs', 'Vision-Language Models',
+  'RAG', 'LLM-as-a-Judge', 'Model Evaluation', 'Computer Vision',
+  'Docker', 'Git',
+],
   experiences: [
     {
       company: 'SACMI Imola',
